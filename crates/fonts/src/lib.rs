@@ -33,7 +33,7 @@ pub use script::{
 };
 pub use shaping::{
     ShapedCluster, ShapedScript, arabic_glyph, arabic_has, face_glyph, hebrew_has, latin_has, shape_arabic, shape_hebrew, shape_latin, shape_thai, shape_thai_styled,
-    shaped_glyph, thai_has,
+    shaped_glyph, thai_has, thai_has_styled,
 };
 
 /// Advance of `s` in Helvetica at `size` points, using the exact standard-14 metrics.
